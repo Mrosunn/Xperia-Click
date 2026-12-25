@@ -1,0 +1,13 @@
+{
+  "android": 13,
+  "assets": {
+    "SHA256SUMS": "8daa8c7af2ed8454afce1ea104c58718df746359816160ec3be097727d855882",
+    "Xperia-IV-Click-PDX215-1.5.4.zip": "1ba99e13af0f127ca3c65cde2fcce108e6c7f67fca4960f6946094449fdc749d"
+  },
+  "author": "MroSung",
+  "device": "XQ-BC72",
+  "firmware": "61.2.G.0.72A",
+  "package_id": "xperia_iv_click",
+  "project": "Xperia-Click",
+  "version": "1.5.4"
+}
